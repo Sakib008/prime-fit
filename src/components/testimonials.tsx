@@ -84,7 +84,7 @@ export function Testimonials() {
 
                                 {/* Content */}
                                 <p className="text-lg mb-6 flex-1 relative z-10 leading-relaxed">
-                                    "{testimonial.content}"
+                                    {testimonial.content}
                                 </p>
 
                                 {/* Author */}
